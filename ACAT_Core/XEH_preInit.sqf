@@ -90,3 +90,69 @@
     {}                                              // onChanged (optional)
 ] call CBA_fnc_addSetting;
 
+// Override Spectate Module Settings
+[
+    "ACAT_Spectate_OverrideModule",                			// setting variable name (no spaces)
+    "CHECKBOX",                                     // type
+    ["Override Module Settings", "Overrides the spectate settings configured by the 3DEN ACAT Spectate Module."], // display name + tooltip
+    ["ACAT", "Spectate Actions"],                    	// category (addon + subgroup)
+    false,                                           // default value
+    true,                                           // isGlobal: true means mission setting is synchronized in MP
+    {}                                              // onChanged (optional)
+] call CBA_fnc_addSetting;
+
+// Spectate Player Side
+[
+    "ACAT_Spectate_Playerside",                			// setting variable name (no spaces)
+    "CHECKBOX",                                     // type
+    ["Spectate Side of Player", "Allows spectating units on the same side as the player."], // display name + tooltip
+    ["ACAT", "Spectate Actions"],                    	// category (addon + subgroup)
+    true,                                           // default value
+    true,                                           // isGlobal: true means mission setting is synchronized in MP
+    {}                                              // onChanged (optional)
+] call CBA_fnc_addSetting;
+
+// Spectate BLUFOR Side
+[
+    "ACAT_Spectate_BLUFOR",                			// setting variable name (no spaces)
+    "CHECKBOX",                                     // type
+    ["Spectate BLUFOR Side", "Allows spectating BLUFOR units."], // display name + tooltip
+    ["ACAT", "Spectate Actions"],                    	// category (addon + subgroup)
+    false,                                           // default value
+    true,                                           // isGlobal: true means mission setting is synchronized in MP
+    {}                                              // onChanged (optional)
+] call CBA_fnc_addSetting;
+
+// Spectate OPFOR Side
+[
+    "ACAT_Spectate_OPFOR",                			// setting variable name (no spaces)
+    "CHECKBOX",                                     // type
+    ["Spectate OPFOR Side", "Allows spectating OPFOR units."], // display name + tooltip
+    ["ACAT", "Spectate Actions"],                    	// category (addon + subgroup)
+    false,                                           // default value
+    true,                                           // isGlobal: true means mission setting is synchronized in MP
+    {}                                              // onChanged (optional)
+] call CBA_fnc_addSetting;
+
+// Spectate GREENFOR Side
+[
+    "ACAT_Spectate_GREENFOR",                			// setting variable name (no spaces)
+    "CHECKBOX",                                     // type
+    ["Spectate GREENFOR Side", "Allows spectating GREENFOR units."], // display name + tooltip
+    ["ACAT", "Spectate Actions"],                    	// category (addon + subgroup)
+    false,                                           // default value
+    true,                                           // isGlobal: true means mission setting is synchronized in MP
+    {}                                              // onChanged (optional)
+] call CBA_fnc_addSetting;
+
+// Spectate Civilian Side
+[
+    "ACAT_Spectate_CIV",                			// setting variable name (no spaces)
+    "CHECKBOX",                                     // type
+    ["Spectate Civilian Side", "Allows spectating Civilian units."], // display name + tooltip
+    ["ACAT", "Spectate Actions"],                    	// category (addon + subgroup)
+    true,                                           // default value
+    true,                                           // isGlobal: true means mission setting is synchronized in MP
+    {}                                              // onChanged (optional)
+] call CBA_fnc_addSetting;
+

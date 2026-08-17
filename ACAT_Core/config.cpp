@@ -49,6 +49,7 @@ class CfgPatches
 	};
 };
 
+#include "cfg3DEN.hpp"
 #include "cfgFunctions.hpp"
 #include "cfgFactionClasses.hpp"
 #include "cfgVehicles_Modules.hpp"

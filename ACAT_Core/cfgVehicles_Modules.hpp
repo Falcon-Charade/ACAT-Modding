@@ -44,6 +44,71 @@ class CfgVehicles
                 defaultValue = "true";
 				expression = "_this setVariable ['ACAT_createTriggerArea', _value, true];";
             };
+
+			class SpectateSidesHeader
+            {
+                property = "ACAT_SpectateSidesHeader";
+				control = "ACAT_AttributeHeading";
+                displayName = "Spectate Sides";
+                tooltip = "";
+                typeName = "STRING";
+                defaultValue = "''";
+            };
+
+            class ACAT_spectatePlayerSide
+            {
+                property = "ACAT_spectatePlayerSide";
+                control = "Checkbox";
+                displayName = "Spectate Player Side";
+                tooltip = "Automatically allows spectating units on the same side as the player.";
+                typeName = "BOOL";
+                defaultValue = "true";
+                expression = "_this setVariable ['ACAT_spectatePlayerSide', _value, true];";
+            };
+            
+            class ACAT_spectateBLUFOR
+            {
+                property = "ACAT_spectateBLUFOR";
+                control = "Checkbox";
+                displayName = "Spectate BLUFOR";
+                tooltip = "Allows spectating BLUFOR units.";
+                typeName = "BOOL";
+                defaultValue = "false";
+                expression = "_this setVariable ['ACAT_spectateBLUFOR', _value, true];";
+            };
+            
+            class ACAT_spectateOPFOR
+            {
+                property = "ACAT_spectateOPFOR";
+                control = "Checkbox";
+                displayName = "Spectate OPFOR";
+                tooltip = "Allows spectating OPFOR units.";
+                typeName = "BOOL";
+                defaultValue = "false";
+                expression = "_this setVariable ['ACAT_spectateOPFOR', _value, true];";
+            };
+            
+            class ACAT_spectateGREENFOR
+            {
+                property = "ACAT_spectateGREENFOR";
+                control = "Checkbox";
+                displayName = "Spectate GREENFOR";
+                tooltip = "Allows spectating GREENFOR units.";
+                typeName = "BOOL";
+                defaultValue = "false";
+                expression = "_this setVariable ['ACAT_spectateGREENFOR', _value, true];";
+            };
+            
+            class ACAT_spectateCivilian
+            {
+                property = "ACAT_spectateCivilian";
+                control = "Checkbox";
+                displayName = "Spectate Civilian";
+                tooltip = "Allows spectating civilian units.";
+                typeName = "BOOL";
+                defaultValue = "true";
+                expression = "_this setVariable ['ACAT_spectateCivilian', _value, true];";
+            };
 		
 			class ModuleDescription : ModuleDescription {}; // Module description should be shown last
 		};

@@ -23,6 +23,11 @@ _isZeusModule = (typeOf _logic) isEqualTo "ACAT_Module_AddSpectate_Zeus";
 
 // --- Resolve MODULE ATTRIBUTES ---
 private _createTriggerArea = true;
+private _spectatePlayerSide = true;
+private _spectateBLUFOR     = false;
+private _spectateOPFOR      = false;
+private _spectateGREENFOR   = false;
+private _spectateCivilian   = true;
 private _a = 0;
 private _b = 0;
 private _angle = 0;
@@ -39,6 +44,13 @@ if (!_isZeusModule) then
 	} forEach _units;
 	[format ["createTrigger=%1", _createTriggerArea]] call ACAT_fnc_dbg;
 };
+
+// --- Resolve Spectate Sides ---
+_spectatePlayerSide = _logic getVariable ["ACAT_spectatePlayerSide", true];
+_spectateBLUFOR     = _logic getVariable ["ACAT_spectateBLUFOR", false];
+_spectateOPFOR      = _logic getVariable ["ACAT_spectateOPFOR", false];
+_spectateGREENFOR   = _logic getVariable ["ACAT_spectateGREENFOR", false];
+_spectateCivilian   = _logic getVariable ["ACAT_spectateCivilian", true];
 
 [format ["Wrapper ran. logic=%1 create=%2 zeus=%3", _logic, _createTriggerArea, _isZeusModule]] call ACAT_fnc_dbg;
 
@@ -134,5 +146,10 @@ else
 	_b,
 	_height,
 	_angle,
-    _isRectangle
+    _isRectangle,
+    _spectatePlayerSide,
+    _spectateBLUFOR,
+    _spectateOPFOR,
+    _spectateGREENFOR,
+    _spectateCivilian
 ] execVM "\ACAT_Core\scripts\addSpectate.sqf";

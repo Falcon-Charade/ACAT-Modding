@@ -17,6 +17,7 @@ class CfgFunctions
             class registerZeusActions {};
 			
             class addSpectateModule {}; 
+            class enterSpectate {};
 		};
 	};
 };
