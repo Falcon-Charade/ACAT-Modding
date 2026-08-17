@@ -41,7 +41,7 @@ class CfgVehicles
                 displayName = "Create Trigger Area";
                 tooltip = "If enabled, create a trigger area as part of spectate setup.";
                 typeName = "BOOL";
-                defaultValue = "false";
+                defaultValue = "true";
 				expression = "_this setVariable ['ACAT_createTriggerArea', _value, true];";
             };
 		

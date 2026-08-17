@@ -33,7 +33,7 @@ private _target  = objNull;
 
 if (!_isZeusModule) then
 {
-	_createTriggerArea = _logic getVariable ["ACAT_createTriggerArea", false];
+	_createTriggerArea = _logic getVariable ["ACAT_createTriggerArea", true];
 	{
 		if (_x isKindOf "EmptyDetector") then { _trigger = _x; };
 	} forEach _units;
